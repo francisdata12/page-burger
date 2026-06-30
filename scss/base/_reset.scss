@@ -1,0 +1,48 @@
+@use 'variables';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: variables.$bg-principal;
+    color: variables.$texto-claro;
+    font-family: variables.$fuente-principal;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.subtitle {
+    color: variables.$color-secundario;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.img-placeholder {
+    background-color: #3a3a3a;
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: variables.$texto-oscuro;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 2px dashed #555;
+}

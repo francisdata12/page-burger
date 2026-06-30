@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rustik - Hamburguesas al Horno & Bebidas Artesanales</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h2>RUSTIK<span>.</span></h2>
+        </div>
+        
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Nuestro Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Sabor rústico sellado al <span>horno</span></h1>
+                <p>Descubre nuestras hamburguesas gourmet cocinadas a fuego lento y acompáñalas con las mejores bebidas artesanales de la casa.</p>
+                <a href="#menu" class="btn-primary">Ver Menú</a>
+            </div>
+        </section>
+
+        <section id="nosotros" class="nosotros container">
+            <div class="nosotros-info">
+                <span class="subtitle">Nuestra Historia</span>
+                <h2>Pasión por lo artesanal</h2>
+                <p>En Rustik no freímos, horneamos. Cada hamburguesa es elaborada con carne seleccionada, sazonada con recetas secretas y sellada al horno de piedra para mantener todos sus jugos. Nuestras bebidas son maceradas localmente con frutas frescas, creando el maridaje perfecto para una experiencia gastronómica única.</p>
+            </div>
+            <div class="nosotros-img">
+                <img src="img/horno1.jpg" alt="Nuestro Equipo en Acción">
+            </div>
+        </section>
+
+        <section id="menu" class="menu container">
+            <div class="menu-header">
+                <span class="subtitle">¿Qué te provoca hoy?</span>
+                <h2>Nuestra Carta</h2>
+                
+                <div class="filtros-container">
+                    <button class="btn-filtro active" data-categoria="todos">Todo el Menú</button>
+                    <button class="btn-filtro" data-categoria="hamburguesas">Al Horno</button>
+                    <button class="btn-filtro" data-categoria="bebidas">Artesanales</button>
+                </div>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                
+                <div class="tarjeta-platillo" data-categoria="hamburguesas">
+                    <div class="platillo-img">
+                        <img src="img/burger1.jpg" alt="La Horneada Clásica">
+                    </div>
+                    <div class="platillo-info">
+                        <h3>La Horneada Clásica</h3>
+                        <p>Pan de masa madre, 180g de carne al horno, queso cheddar fundido y aderezo rústico.</p>
+                        <div class="platillo-footer">
+                            <span class="precio">$8.50</span>
+                            <button class="btn-pedir" data-nombre="La Horneada Clásica">Ordenar <i class="fab fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjeta-platillo" data-categoria="hamburguesas">
+                    <div class="platillo-img">
+                        <img src="img/burger2.jpg" alt="Rustik Ahumada">
+                    </div>
+                    <div class="platillo-info">
+                        <h3>Rustik Ahumada</h3>
+                        <p>Carne al horno, tocino crujiente, cebolla caramelizada, queso provolone y salsa BBQ artesanal.</p>
+                        <div class="platillo-footer">
+                            <span class="precio">$9.99</span>
+                            <button class="btn-pedir" data-nombre="Rustik Ahumada">Ordenar <i class="fab fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjeta-platillo" data-categoria="bebidas">
+                    <div class="platillo-img">
+                        <img src="img/ambar.jpg" alt="Ambar de Parchita">
+                    </div>
+                    <div class="platillo-info">
+                        <h3>Ambar de Parchita</h3>
+                        <p>Bebida fermentada frutal, burbujeante, macerada artesanalmente con maracuyá fresca.</p>
+                        <div class="platillo-footer">
+                            <span class="precio">$3.50</span>
+                            <button class="btn-pedir" data-nombre="Ambar de Parchita">Ordenar <i class="fab fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjeta-platillo" data-categoria="bebidas">
+                    <div class="platillo-img">
+                        <img src="img/frutos.jpg" alt="Frutos del Bosque Infundidos">
+                    </div>
+                    <div class="platillo-info">
+                        <h3>Frutos del Bosque Infundidos</h3>
+                        <p>Combinación silvestre de fresas, moras y un toque de menta con ligera gasificación natural.</p>
+                        <div class="platillo-footer">
+                            <span class="precio">$3.50</span>
+                            <button class="btn-pedir" data-nombre="Frutos del Bosque Infundidos">Ordenar <i class="fab fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto container">
+            <h2>¡Visítanos o haz tu pedido!</h2>
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <h3>Horarios de Atención</h3>
+                    <p><i class="far fa-clock"></i> Jueves a Domingo: 5:00 PM - 11:00 PM</p>
+                    <h3>Ubicación</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal de la Ciudad, Local Rústico 10</p>
+                </div>
+                
+                <form class="contacto-form" id="contacto-form">
+                    <input type="text" placeholder="Tu Nombre" required id="form-nombre">
+                    <textarea placeholder="¿Alguna nota especial para tu pedido?" rows="4" id="form-nota"></textarea>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Rustik Burger. Diseñado desde cero por una Desarrolladora Profesional.</p>
+        <div class="redes">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

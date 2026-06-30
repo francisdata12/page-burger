@@ -1,0 +1,22 @@
+@use '../base/variables';
+
+.footer {
+    background-color: #151515;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+
+    p {
+        color: variables.$texto-oscuro;
+        margin-bottom: 15px;
+    }
+}
+
+.redes a {
+    color: variables.$texto-claro;
+    font-size: 1.3rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+
+    &:hover { color: variables.$color-acento; }
+}

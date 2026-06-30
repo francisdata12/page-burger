@@ -1,0 +1,19 @@
+@use '../base/variables';
+
+.btn-primary {
+    display: inline-block;
+    background-color: variables.$color-acento;
+    color: variables.$texto-claro;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #c4481b;
+        transform: translateY(-2px);
+    }
+}

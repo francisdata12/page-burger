@@ -1,0 +1,22 @@
+// Colores
+$bg-principal: #1e1e1e;
+$bg-secundario: #282828;
+$color-acento: #e05a26; // Naranja horno
+$color-secundario: #f4b41a; // Dorado bebida
+$texto-claro: #f5f5f5;
+$texto-oscuro: #a0a0a0;
+
+// Fuentes
+$fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+@mixin responder-a($pantalla) {
+    @if $pantalla == movil {
+        @media (max-width: 480px) { @content; }
+    }
+    @if $pantalla == tablet {
+        @media (max-width: 768px) { @content; }
+    }
+    @if $pantalla == escritorio-lg {
+        @media (min-width: 992px) { @content; }
+    }
+}

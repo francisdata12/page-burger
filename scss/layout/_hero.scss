@@ -1,0 +1,55 @@
+@use '../base/variables';
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+
+    &-content {
+        max-width: 800px;
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            span { color: variables.$color-acento; }
+
+            @include variables.responder-a(tablet) { font-size: 2.5rem; }
+            @include variables.responder-a(movil) { font-size: 2rem; }
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+}
+
+.nosotros {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+    @include variables.responder-a(tablet) {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    &-info {
+        flex: 1;
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        p { color: variables.$texto-oscuro; }
+    }
+    &-img { flex: 1; }
+}
